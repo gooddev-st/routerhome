@@ -1,0 +1,10 @@
+# Частные настройки Forkop, которые не должны попасть в публичный репозиторий.
+# Скопируйте в config/private.conf (он в .gitignore) и впишите свои значения.
+# post-install.sh добавит их в /etc/config/forkop.
+#
+# destination ДОМЕН|IP|ПОДСЕТЬ  — направить через подписку (секция main)
+# excluded_ip IP                — устройство, которое Forkop не трогает: ни трафик, ни DNS
+
+destination example.com
+destination 203.0.113.10
+excluded_ip 192.168.88.50
